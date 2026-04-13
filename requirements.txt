@@ -1,0 +1,11 @@
+flwr
+torch
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# optional (if used)
+streamlit
+flask
